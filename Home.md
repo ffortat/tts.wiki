@@ -8,3 +8,5 @@ The goal of this project is purely educational regarding :
 * Pipelines
 * Tools dev
 * Documentation
+
+I keep a [logbook](https://github.com/ffortat/tts/wiki/Logbook) of the development process to keep it documented as much as possible.
